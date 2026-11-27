@@ -44,3 +44,29 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+## Web_play
+
+Web_play is a browser-based internet radio player built with React and TypeScript.
+
+### Features
+
+- Listen to seven internet radio stations and switch between them.
+- Play or pause playback and adjust the volume.
+- Tune the sound with a five-band equalizer powered by the Web Audio API.
+- See the selected station and playback or loading errors.
+
+### Run locally
+
+Install the dependencies and start the development server:
+
+```bash
+npm install
+npm start
+```
+
+Then open [http://localhost:3000](http://localhost:3000).
+
+### License
+
+This project is licensed under the GNU Affero General Public License v3.0. See [LICENSE](./LICENSE).
